@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import Footer from "./Footer";
 
 const Home = () => {
   return (
@@ -81,11 +82,8 @@ const Home = () => {
         </div>
       </main>
 
-      {/* ===== FOOTER ===== */}
-      <footer className="text-center py-6 bg-black/30">
-        © 2026 MovieBooking • All Rights Reserved
-      </footer>
-
+      
+<Footer/>
     </div>
   );
 };
